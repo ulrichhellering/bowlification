@@ -95,6 +95,19 @@
     gap: 14px;
   }
   .summary h2 { font-family: var(--display); font-size: 21px; margin: 0; }
+  /* Ein Link, der aussieht wie ein Knopf. Bewusst kein Badge-Bild von Apple oder
+     Amazon: Die Seite lädt nichts von fremden Servern. */
+  .button {
+    align-self: flex-start;
+    display: inline-block;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--paper);
+    background: var(--accent);
+    border-radius: 999px;
+    padding: 9px 18px;
+    text-decoration: none;
+  }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip {
     font-size: 13px;
@@ -192,7 +205,7 @@
     </picture>
     <div>
       <h1>Bowlification</h1>
-      <p class="sub">Hilfe, Kontakt und Rechtliches</p>
+      <p class="sub">Vegane Bowls nach Bauplan</p>
     </div>
   </header>
 
@@ -203,16 +216,41 @@
   </nav>
 
   <div class="summary">
-    <h2>Bowlification</h2>
+    <h2>Die App</h2>
     <p>Eine App für das iPhone, mit der sich aus 70 Zutaten vegane Bowls zusammenstellen
-    lassen — nach einem Bauplan statt nach festen Gerichten. Sie arbeitet vollständig auf dem Gerät.</p>
+    lassen — nach einem Bauplan statt nach festen Gerichten. Du tippst an, worauf du Lust
+    hast; was nicht zur Geschmackswelt der Sauce passt, wird ausgegraut. Für jede fertige
+    Bowl zeigt sie, was du in welcher Reihenfolge tust. Sie arbeitet vollständig auf dem
+    Gerät.</p>
+    <p>Gratis sind 16 Cremes und Saucen, alle 70 Zutaten mit ihren Steckbriefen, der Würfel,
+    der Ablaufplan und drei Lieblingsbowls. Premium, ein einmaliger Kauf ohne Abo, schaltet
+    16 weitere Cremes und Saucen frei, dazu den Vorrat mit Einkaufsliste und unbegrenzt
+    viele Lieblingsbowls.</p>
     <div class="chips">
       <span class="chip">Kein Konto</span>
       <span class="chip">Keine Werbung</span>
       <span class="chip">Kein Tracking</span>
       <span class="chip">Funktioniert im Flugmodus</span>
     </div>
+    <!-- Apple-ID der App aus App Store Connect (App-Informationen › Allgemeine
+         Informationen). Ändert sich nie, auch nicht mit neuen Versionen. -->
+    <a class="button" href="https://apps.apple.com/de/app/bowlification/id6814083192">Im App Store ansehen</a>
   </div>
+
+  <!-- DAS BUCH: Diesen Kasten einkommentieren, sobald das Buch erscheint, und
+       AMAZON_LINK durch die Adresse der Buchseite bei Amazon ersetzen. Dann auch in
+       datenschutz.html, Abschnitt 8, beim App Store „und auf Amazon“ ergänzen.
+
+  <div class="summary">
+    <h2>Das Buch</h2>
+    <p><em>Bowlification</em> gibt es auch als Kindle-E-Book: ein Ratgeber zum selben
+    Prinzip wie die App. Es erklärt, warum der Bauplan so ist, wie er ist, was eine
+    pflanzliche Bowl für den Körper leistet und was nicht, welche Nährstoffe kritisch
+    sind und welche Ergänzungen wirklich nötig sind. Dazu alle 70 Zutaten, alle
+    32 Cremes und Saucen mit Rezept und zwölf Bowls zum Nachkochen.</p>
+    <a class="button" href="AMAZON_LINK">Bei Amazon ansehen</a>
+  </div>
+  -->
 
   <section>
     <h2><span class="num">1</span>Hilfe und Kontakt</h2>
@@ -234,12 +272,14 @@
     du im Vorrat als fehlend markiert hast. Ein Tipp auf eine graue Zutat sagt dir, woran
     es liegt. Cremes und Saucen mit einer goldenen Krone gehören zu Premium; ein Tipp
     darauf zeigt, was Premium umfasst.</p>
-    <h3>Wo liegen meine Bowls und mein Vorrat?</h3>
+    <h3>Wo liegen meine Bowls, Notizen und mein Vorrat?</h3>
     <p>Im geschützten Speicherbereich der App auf deinem iPhone. Sie werden nicht
-    übertragen und liegen auf keinem Server.</p>
+    übertragen und liegen auf keinem Server. Sicherst du dein iPhone in iCloud oder auf
+    einem Computer, sind sie in dieser Sicherung enthalten.</p>
     <h3>Wie bekomme ich sie auf ein neues Gerät?</h3>
-    <p>In den Lieblingsbowls im Menü oben rechts über „Sichern“ eine Datei erzeugen, auf
-    dem neuen Gerät im selben Menü über „Laden“ wieder einlesen.</p>
+    <p>Unter „Das Konzept“ › „Über die App“ › „Deine Daten“ über „Sichern“ eine Datei
+    erzeugen, auf dem neuen Gerät an derselben Stelle über „Laden“ wieder einlesen. Wer das
+    neue iPhone aus einem Backup einrichtet, hat ohnehin alles dabei.</p>
     <h3>Braucht die App eine Internetverbindung?</h3>
     <p>Nein. Sie stellt selbst keine her und funktioniert im Flugmodus genauso. Nur wer
     Premium kauft oder Käufe wiederherstellt, braucht Internet, denn das läuft über den
@@ -255,7 +295,7 @@
 
   <footer>
     In der App stehen das Impressum und eine Kurzfassung zum Datenschutz unter
-    „Das Konzept“ → „Rechtliches“.
+    „Das Konzept“ → „Über die App“.
   </footer>
 
 </div>
